@@ -35,7 +35,7 @@ export default async function SingleArticlePage(props: {
   return (
     <BlogLayout article={article} locale={params.locale}>
       <ClientSlugHandler localizedSlugs={localizedSlugs} />
-      <BlocksRenderer content={article.content} />
+      <BlocksRenderer content={article.content || []} />
     </BlogLayout>
   );
 }
