@@ -55,6 +55,8 @@ export default async function fetchContentType(
     });
 
     if (!response.ok) {
+      console.log(response);
+      
       console.error(
         `Failed to fetch data from Strapi (url=${url.toString()}, status=${response.status})`
       );
